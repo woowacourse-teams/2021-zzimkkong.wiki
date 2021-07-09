@@ -91,7 +91,10 @@ nohup java -Dspring.profiles.active=prod -jar /home/ubuntu/zzimkkong/deploy/back
 
 # jenkins restart
 
+- Jenkins 브라우저 접속 시 재시작이 필요한 상황에 이를 수동으로 해주는 URL
+```
 http://52.79.74.248:8080/safeRestart
+```
 
 ## 나머지 Jenkins 관련 세부 설정은 [여기](https://pjh3749.tistory.com/261)에서 확인 가능!
 
