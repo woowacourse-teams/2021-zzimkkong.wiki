@@ -1,10 +1,14 @@
 # ssh EC2 접속
 
 ## service
+```
 ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.78.60.9
+```
 
 ## jenkins
+```
 ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
+```
 
 # server log 확인
 
