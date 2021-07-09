@@ -1,5 +1,7 @@
 # jenkins server ssh 접속
+```
 ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
+```
 
 # jenkins 브라우저로 접속
 
