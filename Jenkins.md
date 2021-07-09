@@ -116,3 +116,6 @@ https://www.grepiu.com/post/43
 
 - Jenkins + Slack Notification
 https://joyfulhome.tistory.com/146
+
+- Jenkins + Github Webhook
+https://nearsoft.com/blog/how-to-get-jenkins-to-execute-builds-automatically-with-github/
