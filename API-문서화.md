@@ -16,7 +16,7 @@ build/generated-snippets/기능명/메서드명 에 `http-request.adoc`, `http-r
 include::기능명.adoc[] //기능명은 도메인명
 ```
 
-- src/docs/asciidoc/기능명.doc 추가(member.doc 참고)합니다.
+- src/docs/asciidoc/기능명.adoc 추가(member.adoc 참고)합니다.
 ```
 == 기능명
 === 기능명과 하나의 기능 
