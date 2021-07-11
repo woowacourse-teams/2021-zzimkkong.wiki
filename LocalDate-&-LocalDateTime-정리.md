@@ -70,7 +70,7 @@ public class ReservationResponse {
 ```
 
 - @JsonFormat 사용시 다른 필드들이 인식되지 않는 이슈가 발생
-- @JsonFormat을 붙여준 필드 이외의 필드들에 모두 @JsonProperty 어노테이션을 붙여줘야 다른 Request DTO 필드들도 인식됨
+- @JsonFormat을 붙여준 필드 이외의 필드들에 모두 @JsonProperty 어노테이션을 붙여줘야 다른 response DTO 필드들도 인식됨
 - 그리고 최상위 DTO에서 @JsonIgnoreProperties(ignoreUnknown = true)를 붙여줘야 했음
 - 안그러면 ‘timestamp’라는 Unknown 필드가 ignore 되지 않았다는 에러 메세지가 떴음
 - 아직도 원인을 모르겠음
