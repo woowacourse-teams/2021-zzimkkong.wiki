@@ -88,5 +88,6 @@ Signature는 Header와 Payload를 해싱의 값으로 이용하기 때문에, �
 - `JwtUtils`의 내부 클래스 `PayloadBuilder`를 생성합니다.
 - 일부 관습적인 payload 값들을 메소드명을 통해 쉽게 설정할 수 있도록 도와줍니다.
 - 예컨대, `setSubject(String)` 메소드는 매개변수로 받은 문자열을 payload의 `sub` 키에 value로 설정합니다.
+- 마지막으로 build()를 하면 Map<String, Object>
 
 ### JwtUtils.validateToken(String token);
