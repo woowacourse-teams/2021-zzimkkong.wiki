@@ -14,7 +14,7 @@ Jason Web Token은 JSON로 쓰여진 2가지 부분(Header, Payload)과 암호�
 #### `Header`
 Json 형식으로 이루어져있다. 각 key에는 다음과 같은 정보가 들어간다.
 - `typ`: 토큰의 타입을 담는다. e.g., 'jwt'
-- `alg`: JWT의 마지막 부분 `Signature`를 복호화하기 위해 어떤 알고리즘을 사용하는지 적는다. e.g., 'hs-256'
+- `alg`: JWT의 마지막 부분 `Signature`를 생성하기 위해 어떤 알고리즘을 사용하는지 적는다. e.g., 'hs-256'
 
 #### `Payload`
 Json 형식으로 이루어져있다. 기본적으로 원하는 값을 넣어서 사용하는데에 주로 쓰인다.
