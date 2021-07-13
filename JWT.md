@@ -78,6 +78,15 @@ Signature는 Header와 Payload를 해싱의 값으로 이용하기 때문에, �
 
 ### JwtUtils.createToken(Map<String, Object> payload);
 
+- Map의 값들을 이용해 payload를 JSON 형태로 생성합니다.
+- value는 Object 타입으로, 라이브러리의 내부 직렬화 로직에 의해 직렬화되어 사용됩니다.
+- payload에 설정된 값들 이외에 `iat`(issuedAt), `exp`(expiredAt)을 설정합니다.
+- 만료기한을 뜻하는 `exp`값은 설정 파일(appliction.properties)에 설정된 유효기간에 의해 설정됩니다.
+
 ### JwtUtils.payloadBuilder();
+
+- `JwtUtils`의 내부 클래스 `PayloadBuilder`를 생성합니다.
+- 일부 관습적인 payload 값들을 메소드명을 통해 쉽게 설정할 수 있도록 도와줍니다.
+- 예컨대, `setSubject(String)` 메소드는 매개변수로 받은 문자열을 payload의 `sub` 키에 value로 설정합니다.
 
 ### JwtUtils.validateToken(String token);
