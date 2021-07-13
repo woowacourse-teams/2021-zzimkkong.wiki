@@ -1,7 +1,7 @@
 # JWT
 
 - JWT의 기본적인 개념
-- 관련된 JwtUtils의 API 설명
+- 프로젝트에서 토큰을 다루기 위해 만든 JwtUtils의 API 설명
 
 ## JWT의 구조
 
@@ -69,4 +69,5 @@ Base64로 인코딩했을 뿐 암호화되어 있는 것은 아니기 때문에 
 #### 3. 클라이언트는 Header 혹은 Payload를 조작한 JWT로 인증할 수 없다.
 
 Signature는 Header와 Payload를 해싱의 값으로 이용하기 때문에, 이 둘의 값이 바뀌면 Signature도 바뀌어야 한다.
+
 서버는 클라이언트로부터 받은 Header와 Payload를 다시 해싱 및 암호화한 후 Signature와 일치하는지를 검사하기 때문에, 클라이언트가 이 값을 바꾸었다면 Signature 인증에 실패할 수 밖에 없다.
