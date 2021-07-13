@@ -74,10 +74,10 @@ Signature는 Header와 Payload를 해싱의 값으로 이용하기 때문에, �
 
 -------
 
-## JwtUtils
+## JwtUtils API
 
 ### JwtUtils.createToken(Map<String, Object> payload);
 
-### JwtUtils.validateToken(String token);
-
 ### JwtUtils.payloadBuilder();
+
+### JwtUtils.validateToken(String token);
