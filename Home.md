@@ -11,3 +11,5 @@ Welcome to the 2021-zzimkkong wiki!
 - [LocalDate & LocalDateTime 정리](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/LocalDate-&-LocalDateTime-정리)
 
 - [정규표현식 (Regular Expression)](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D-(Regular-Expression))
+
+- [프론트엔드 컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)
