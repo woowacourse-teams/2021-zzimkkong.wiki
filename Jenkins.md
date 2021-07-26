@@ -17,14 +17,6 @@ ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
 http://52.79.74.248:8080
 ```
 
-# jenkins zzimkkong 계정 정보 
-
-```
-ID: zzimkkong
-PW: zzimkkong1!
-EMAIL: ssangyu123@gmail.com
-```
-
 # jenkins server docker container run command
 
 ```
