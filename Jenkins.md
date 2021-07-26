@@ -1,10 +1,12 @@
-# Backend
-
+# Jenkins 설명서
+## Backend
 [CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
 
-# Frontend
-
+## Frontend
 [CI/CD](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
+
+## PR - Build Test
+[PR](https://www.notion.so/xrabcde/Jenkins-PR-609bff3ada604c5a96dbe7f8311a2562)
 
 # jenkins server ssh 접속
 ```
