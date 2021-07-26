@@ -42,53 +42,6 @@ docker logs [dockerId] # container ID도 가능
 docker exec -it jenkins /bin/bash
 ```
 
-# 진행 도중 발생했던 이슈
-
-- zzimkkong project의 backend 폴더 내부에 gradle/wrapper/gradle-wrapper.jar 파일이 있는데도 gradlew clean build가 안됨
-
-## 발생한 에러 메세지
-> Error: Could not find or load main class org.gradle.wrapper.GradleWrapperMain
-
-- 위 에러 메세지는 gradle-wrapper.jar 파일을 찾을 수 없기 때문에 발생하는 에러임
-
-## 원인
-- root (i.e. 2021-zzimkkong)로 부터 백엔드엔드 프론트엔드 폴더가 따로 있는 상황
-- jenkins는 root에서 gradle 관련 파일을 찾으려 하기 때문에, jenkins가 잘 찾을 수 있도록 관련 경로를 모두 명시 해주어야 함
-
-## 해결책
-- jenkins 브라우저 접속 - project zzimkkong 선택 - 구성 (톱니바퀴) - Build 설정
-- `Wrapper Location`: backend
-- 고급 속성- `Root Build script`: backend
-- `Wrapper Location`는 gradlew의 위치를 명시
-- `Root Build script`는 build.gradle의 위치를 명시
-- zzimkkong 의 경우 root (repository 최상위 폴더 2021-zzimkkong) 에서 backend 폴더로 들어와야 모든 gradle 관련 파일들이 있음
-
-# init_server.sh 내용
-
-- 현재 zzimkkong application server 상 에서 /home/ubuntu/zzimkkong/script 에 있음
-- jenkins가 빌드가 끝난 후 자동으로 실행해 주는 script 
-
-```
-#!/bin/bash
-
-echo "> 현재 구동중인 zzimkkong application pid 확인" 
-
-CURRENT_PID=$(ps -ef | grep java | grep backend* | awk '{print $2}')
-
-echo "$CURRENT_PID"
-
-if [ -z $CURRENT_PID ]; then
-        echo "> 현재 구동중인 애플리케이션이 없으므로 종료하지 않습니다." 
-else
-        echo "> kill -9 $CURRENT_PID" 
-        kill -9 $CURRENT_PID
-        sleep 10
-fi
-echo "> 새 zzimkkong application 배포 합니다" 
-
-nohup java -Dspring.profiles.active=prod -jar /home/ubuntu/zzimkkong/deploy/backend-0.0.1-SNAPSHOT.jar 1> /dev/null 2>&1 &
-```
-
 # jenkins restart
 
 - Jenkins 브라우저 접속 시 재시작이 필요한 상황에 이를 수동으로 해주는 URL
@@ -96,7 +49,13 @@ nohup java -Dspring.profiles.active=prod -jar /home/ubuntu/zzimkkong/deploy/back
 http://52.79.74.248:8080/safeRestart
 ```
 
-## 나머지 Jenkins 관련 세부 설정은 [여기](https://pjh3749.tistory.com/261)에서 확인 가능!
+# Backend
+
+[CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
+
+# Frontend
+
+[CI/CD](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
 
 # References
 - Main Reference
