@@ -15,3 +15,8 @@
 
 ### patch
 - 기존 기능을 수정 후 배포할 경우 버전을 1씩 올린다. (ex) X.X.1 -> X.X.2
+
+## Tagging 방법
+
+1. 특정 스프린트 혹은 기능 구현 완료 후 package.json 파일의 버전을 올리는 PR 생성 후 merge
+2. 해당 commit에 git tag의 기능을 이용하여 버저닝
