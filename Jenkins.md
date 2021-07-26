@@ -1,3 +1,11 @@
+# Backend
+
+[CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
+
+# Frontend
+
+[CI/CD](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
+
 # jenkins server ssh 접속
 ```
 ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
@@ -48,14 +56,6 @@ docker exec -it jenkins /bin/bash
 ```
 http://52.79.74.248:8080/safeRestart
 ```
-
-# Backend
-
-[CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
-
-# Frontend
-
-[CI/CD](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
 
 # References
 - Main Reference
