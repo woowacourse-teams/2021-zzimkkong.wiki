@@ -1,4 +1,4 @@
-# Jenkins 설명서
+# 설정 관련 설명서
 ## Backend
 [CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
 
