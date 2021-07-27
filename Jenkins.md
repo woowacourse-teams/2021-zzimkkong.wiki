@@ -1,12 +1,11 @@
 # Jenkins 설정
-## Backend
-[CI/CD](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
+## CI/CD
+[Backend 설정](https://www.notion.so/xrabcde/Jenkins-backend-dd8359a74bbd461ba4783bf75f6cfbbf)
 
-## Frontend
-[CI/CD](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
+[Frontend 설정](https://www.notion.so/xrabcde/Jenkins-frontend-5ce99d016e1e4352af020c9380d90604)
 
 ## PR - Build Test
-[PR](https://www.notion.so/xrabcde/Jenkins-PR-609bff3ada604c5a96dbe7f8311a2562)
+[설정](https://www.notion.so/xrabcde/Jenkins-PR-609bff3ada604c5a96dbe7f8311a2562)
 
 # jenkins server ssh 접속
 ```
