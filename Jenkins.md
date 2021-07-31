@@ -15,7 +15,7 @@ ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
 # jenkins 브라우저로 접속
 
 ```
-http://3.36.90.237:8080
+http://15.164.196.248/:8080
 ```
 
 # jenkins server docker container run command
@@ -47,7 +47,7 @@ docker exec -it jenkins /bin/bash
 
 - Jenkins 브라우저 접속 시 재시작이 필요한 상황에 이를 수동으로 해주는 URL
 ```
-http://3.36.90.237:8080/safeRestart
+http://15.164.196.248:8080/safeRestart
 ```
 
 # References
