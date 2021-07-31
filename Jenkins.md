@@ -15,7 +15,7 @@ ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.79.74.248
 # jenkins 브라우저로 접속
 
 ```
-http://52.79.74.248:8080
+http://3.36.90.237:8080
 ```
 
 # jenkins server docker container run command
