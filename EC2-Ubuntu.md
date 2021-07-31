@@ -7,7 +7,7 @@ ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.78.60.9
 
 ## jenkins
 ```
-ssh -i [KEY-zzimkkong.pem 경로] ubuntu@3.36.90.237
+ssh -i [KEY-zzimkkong.pem 경로] ubuntu@15.164.196.248
 ```
 
 # server log 확인
