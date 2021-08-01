@@ -1,14 +1,12 @@
-Welcome to the 2021-zzimkkong wiki!
+# ✅ 찜꽁 ✅ 위키에 오신 것을 환영합니다!
+> 공간을 한 눈에, 예약은 한 번에!  
 
-## 백엔드
-- [API 문서화](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/API-%EB%AC%B8%EC%84%9C%ED%99%94)  
-- [EC2 Ubuntu](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/EC2-Ubuntu)  
-- [Jenkins](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Jenkins)
-- [JWT](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/JWT)
-- [LocalDate & LocalDateTime 정리](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/LocalDate-&-LocalDateTime-정리)
-- [정규표현식 (Regular Expression)](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D-(Regular-Expression))
-- [DB flyway](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/DB-flyway-(%EC%9E%91%EC%84%B1%EC%A4%91))
+맞춤형 공간예약 시스템을 구축해주는 서비스, 찜꽁입니다.
 
-## 프론트엔드
-- [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)
-- [시맨틱 버저닝](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-Semantic-Versioning)
+
+## 팀원 👨‍👨‍👧‍👧👩‍👦‍👦
+
+|Back-End|Back-End|Back-End|Back-End|Front-End|Front-End|Front-End|
+| :----------: |  :--------:  |  :---------: |  :---------: |  :---------: |  :---------: |  :---------: |
+| <img src="https://avatars.githubusercontent.com/u/49346677?v=4" width=400px alt="김김"/> | <img src="https://avatars.githubusercontent.com/u/56033755?v=4" width=400px alt="바다"/> | <img src="https://avatars.githubusercontent.com/u/58401309?v=4" width=400px alt="삭정"/> | <img src="https://avatars.githubusercontent.com/u/43775108?v=4" width=400px alt="샐리"> | <img src="https://avatars.githubusercontent.com/u/45230497?v=4" width=400px alt="썬"> | <img src="https://avatars.githubusercontent.com/u/61097373?v=4" width=400px alt="유조"> | <img src="https://avatars.githubusercontent.com/u/2542730?v=4" width=400px alt="체프"> |
+|  [김김](https://github.com/tributetothemoon)  |  [바다](https://github.com/xrabcde)  |  [삭정](https://github.com/sakjung)  |  [샐리](https://github.com/dusdn1702)  |  [썬](https://github.com/SunYoungKwon)  |  [유조](https://github.com/yujo11)  |  [체프](https://github.com/Puterism)  |
