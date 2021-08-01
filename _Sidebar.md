@@ -15,3 +15,5 @@
 ### 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
 - [시맨틱 버저닝](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-Semantic-Versioning)
+
+---
