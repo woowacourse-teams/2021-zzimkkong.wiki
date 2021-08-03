@@ -78,8 +78,8 @@ mysql> select * from flyway_schema_history;
 
 ## 원인
 
-- prod properties 파일에 `spring.flyway.baseline-version=0` 설정이 누락되어 있었음
-- 위 default 설정은 `1`이기 때문에 flyway가 우리가 처음 작성한 V1 파일을 무시했던 것임
+- `application-prod.properties` 파일에 `spring.flyway.baseline-version=0` 설정이 누락되어 있었음
+- 위 baseline version의 default 설정은 `1`이기 때문에 flyway가 우리가 처음 작성한 V1 파일을 무시했던 것임
 
 ## 해결
 - 단순히 V2 파일을 추가로 만들어서 해결함
