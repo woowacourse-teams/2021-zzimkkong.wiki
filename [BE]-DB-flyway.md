@@ -57,3 +57,6 @@ ALTER TABLE table_name CHANGE COLUMN ex_column ex_column2 varchar(20) NULL;
 ALTER TABLE table_name DROP COLUMN ex_column;
 ```
 ### 3. 작성한 sql 문과 함께 기능에 대한 PR을 날린 뒤, dev에 머지가 되면 빌드시 DB에 변경사항이 반영된다. 
+
+# ❗️주의❗️
+> 한번 작성 후 빌드가 된 sql문은 수정 혹은 삭제를 하면 안 됩니다. 변경이 필요하다면 버전을 올린 sql문을 추가로 작성해주셔야 합니다. 
