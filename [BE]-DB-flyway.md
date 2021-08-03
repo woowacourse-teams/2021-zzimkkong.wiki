@@ -1,8 +1,8 @@
-### Flyway란?
+## Flyway란?
 - Flyway는 오픈소스 마이그레이션 툴이다.
 - 소스코드를 형상관리하는 Git과 같이 Flyway는 버전 관리 목적인 SCHEMA_VERSION 테이블을 통해 SQL 스크립트의 변화를 추적하면서 자동적으로 DB를 관리한다.
 
-### 준비
+## 준비
 - 스프링 부트 `build.gradle`에서 의존성을 추가한다.
 
 ```
@@ -28,8 +28,8 @@ spring.flyway.useMysqlMetadata=true
   - 기본값 : 1
   - 보통 버전파일이 V1__의 형태로 버전 1부터 시작하기 때문에 0으로 하는 것을 추천
 
-### flyway 적용 후 DB 변경방법
-1. sql 파일 생성
+## flyway 적용 후 DB 변경방법
+### 1. sql 파일 생성
 - `resources/db/migration` 위치에 sql 파일을 생성한다.
 - 파일의 네이밍 규칙은 다음과 같다.  
 ![naming](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fxt6nl%2FbtqMehQBsUt%2FacjuAbz4VYoJEEGiksCgp1%2Fimg.png)
@@ -39,7 +39,7 @@ spring.flyway.useMysqlMetadata=true
   - version과 description 사이의 `__` (언더바 2개)는 반드시 있어야 함 (1개면 에러 발생)
   - description : schema_version 테이블에 저장시 설명으로 사용
   - suffix : 확장자, 기본은 `.sql`
-2. 파일에 DB에 변경하고자 하는 내용의 SQL문을 작성한다.
+### 2. 파일에 DB에 변경하고자 하는 내용의 SQL문을 작성한다.
 - 컬럼 추가
 ```
 ALTER TABLE table_name ADD COLUMN ex_column varchar(20) NOT NULL;
@@ -56,4 +56,4 @@ ALTER TABLE table_name CHANGE COLUMN ex_column ex_column2 varchar(20) NULL;
 ```
 ALTER TABLE table_name DROP COLUMN ex_column;
 ```
-3. 작성한 sql 문과 함께 기능에 대한 PR을 날린 뒤, dev에 머지가 되면 빌드시 DB에 변경사항이 반영된다. 
+### 3. 작성한 sql 문과 함께 기능에 대한 PR을 날린 뒤, dev에 머지가 되면 빌드시 DB에 변경사항이 반영된다. 
