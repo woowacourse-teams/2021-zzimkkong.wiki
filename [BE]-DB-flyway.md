@@ -30,7 +30,7 @@ spring.flyway.useMysqlMetadata=true
 
 ## flyway 적용 후 DB 변경방법
 ### 1. sql 파일 생성
-- `resources/db/migration` 위치에 sql 파일을 생성한다.
+- `resources/db/migration/prod` 위치에 sql 파일을 생성한다.
 - 파일의 네이밍 규칙은 다음과 같다.  
 ![naming](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fxt6nl%2FbtqMehQBsUt%2FacjuAbz4VYoJEEGiksCgp1%2Fimg.png)
   - 왼쪽부터 prefix, version, description, suffix 순
