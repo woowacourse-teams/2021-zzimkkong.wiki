@@ -42,23 +42,23 @@ spring.flyway.useMysqlMetadata=true
 ### 2. 파일에 DB에 변경하고자 하는 내용의 SQL문을 작성한다.
 - 컬럼 추가
 ```
-ALTER TABLE table_name ADD COLUMN column_name varchar(20) NOT NULL;
+ALTER TABLE 테이블이름 ADD COLUMN 컬럼이름 varchar(20) NOT NULL;
 ```
 - 컬럼 추가 (디폴트값 지정)
 ```
-ALTER TABLE table_name ADD COLUMN column_name varchar(20) NOT NULL DEFAULT 기본값;
+ALTER TABLE 테이블이름 ADD COLUMN 컬럼이름 varchar(20) NOT NULL DEFAULT 기본값;
 ```
 - 컬럼 변경
 ```
-ALTER TABLE table_name MODIFY COLUMN column_name varchar(20) NULL;
+ALTER TABLE 테이블이름 MODIFY COLUMN 컬럼이름 varchar(20) NOT NULL;
 ```
 - 컬럼 이름 변경
 ```
-ALTER TABLE table_name CHANGE COLUMN column_name column_name2 varchar(20) NULL;
+ALTER TABLE 테이블이름 CHANGE COLUMN 기존컬럼이름 변경할컬럼이름 varchar(20) NOT NULL;
 ```
 - 컬럼 삭제
 ```
-ALTER TABLE table_name DROP COLUMN ex_column;
+ALTER TABLE 테이블이름 DROP COLUMN 컬럼이름;
 ```
 ### 3. 작성한 sql 문과 함께 기능에 대한 PR을 날린 뒤, dev에 머지가 되면 빌드시 DB에 변경사항이 반영된다. 
 
