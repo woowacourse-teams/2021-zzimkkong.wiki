@@ -49,7 +49,7 @@ iii) `최상위디렉토리/.gitmodules`에 잘 추가되었다면 성공이다.
 
 ### case 1. 레포지토리를 클론 받는 경우
 
-1. 클론 옵션에 `—-recurse—submodules`을 붙여준다.
+i) 클론 옵션에 `—-recurse—submodules`을 붙여준다.
 
 - `git clone —-recurse—submodules ${슈퍼 프로젝트 레포지토리 Url}`
 
@@ -59,12 +59,12 @@ $ git clone —-recurse—submodules https://github.com/woowacourse-teams/2021-z
 
 ### case 2. 이미 작업중인 레포지토리가 있는 경우 (원격 저장소에 누군가 서브모듈을 등록해 Push한 경우)
 
-1. 프로젝트를 최신화 해준다.
+i) 프로젝트를 최신화 해준다.
 ``` bash
 $ git pull
 ```
 
-2. 서브 모듈들을 일괄적으로 클론해온다.
+ii) 서브 모듈들을 일괄적으로 클론해온다.
 ``` bash
 $ git submodule update --init --remote
 ```
@@ -73,7 +73,7 @@ $ git submodule update --init --remote
 
 슈퍼 프로젝트 레포지토리에서 `pull`을 한다고 해서 서브모듈까지 업데이트 되지 않는다. 미리 말했듯, 서브모듈은 슈퍼레포지토리의 관리 영역이 아니기 때문이다.
 
-1. 각 서브 모듈을 일괄적으로 업데이트 해준다.
+i) 각 서브 모듈을 일괄적으로 업데이트 해준다.
 `git submodule update --remote --merge`
 ``` bash
 $ git submodule update --remote --merge
