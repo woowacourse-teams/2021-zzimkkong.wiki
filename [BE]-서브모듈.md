@@ -27,3 +27,10 @@ ii) git submodule add -b ${브랜치명} ${서브모듈로 쓰고자하는 레�
 git submodule add- b main https://github.com/zzimkkong/config
 ```
 
+`최상위디렉토리/.gitmodules`에 잘 추가되었다면 성공이다.
+```
+[submodule "backend/src/main/resources/config"]
+	path = backend/src/main/resources/config
+	url = https://github.com/zzimkkong/config.git
+	branch = main
+```
