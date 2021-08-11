@@ -37,7 +37,7 @@ ii) `git submodule add` 커맨드를 이용해, 서브모듈을 등록한다.
 $ git submodule add -b main https://github.com/zzimkkong/config
 ```
 
-`최상위디렉토리/.gitmodules`에 잘 추가되었다면 성공이다.
+iii) `최상위디렉토리/.gitmodules`에 잘 추가되었다면 성공이다.
 ```
 [submodule "backend/src/main/resources/config"]
 	path = backend/src/main/resources/config
