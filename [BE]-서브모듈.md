@@ -24,7 +24,7 @@ cd backend/src/main/resources
 
 ii) git submodule add -b ${브랜치명} ${서브모듈로 쓰고자하는 레포지토리 Url}
 ``` bash
-git submodule add- b main https://github.com/zzimkkong/config
+git submodule add -b main https://github.com/zzimkkong/config
 ```
 
 `최상위디렉토리/.gitmodules`에 잘 추가되었다면 성공이다.
