@@ -1,5 +1,6 @@
 ### 1. 현재 돌아가고 있는 컨테이너를 image화 하기
 `$ docker stop 컨테이너ID`
+
 `$ docker commit -a "만들이미지이름" 컨테이너id 현재이미지이름`
 
 ### 2. 우리의 프로젝트 기본 세팅을 image화 하기
