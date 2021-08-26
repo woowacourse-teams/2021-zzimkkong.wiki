@@ -40,7 +40,6 @@ scp -i ~/Downloads/KEY-zzimkkong.pem ~/Downloads/backup.sql ubuntu@ 13.124.27.10
 4. 새 인스턴스에서 DB 복원 명령어를 사용해 백업파일을 데이터로 복원합니다.
 
 ```
-mkdir backup
 cd backup
 
 // mysql -u 사용자계정 -p 새데이터베이스명 > 백업파일이름.sql
