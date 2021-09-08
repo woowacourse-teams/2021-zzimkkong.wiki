@@ -42,7 +42,7 @@ scp -i ~/Downloads/KEY-zzimkkong.pem ~/Downloads/backup.sql ubuntu@ 13.124.27.10
 ```
 cd backup
 
-// mysql -u 사용자계정 -p 새데이터베이스명 > 백업파일이름.sql
+// mysql -u 사용자계정 -p 새데이터베이스명 < 백업파일이름.sql
 mysql -u root -p zzimkkong < backup.sql
 ```
 
