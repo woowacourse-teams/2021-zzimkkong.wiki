@@ -11,6 +11,7 @@
 - [정규표현식 (Regular Expression)](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D-(Regular-Expression))  
 - [DB flyway](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-flyway)
 - [DB 백업](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-%EB%B0%B1%EC%97%85)
+- [DB Indexing](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-Indexing)
 - [서브모듈](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - [docker image](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-docker-image-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ---
