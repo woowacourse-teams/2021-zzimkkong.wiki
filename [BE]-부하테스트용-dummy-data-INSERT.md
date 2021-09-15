@@ -55,7 +55,7 @@ DROP procedure IF EXISTS loopInsert$$
 create procedure loopInsert()
 begin
     declare i int default 530000; // space_id 입니다. default value와 while loop break 값은 table 확인해서 유동적으로 바꿔주면 됩니다
-    declare j int default 1; // 공간당 넣고싶은 reservation 갯수
+    declare j int default 1; // 공간당 넣고싶은 reservation 갯수 (1분 단위로 시간이 증가하면서 예약이 생성되는 로직입니다)
     while i <= 532600 do
 	set j = 1;
 	while j <= 200 do
