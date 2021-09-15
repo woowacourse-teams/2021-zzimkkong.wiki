@@ -12,7 +12,7 @@
 - [DB flyway](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-flyway)
 - [DB 백업](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-%EB%B0%B1%EC%97%85)
 - [DB Indexing](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-Indexing)
-- [부하테스트용 DB dummy data loop INSERT](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-dummy-data-INSERT)
+- [DB dummy data loop INSERT](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-dummy-data-INSERT)
 - [서브모듈](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - [docker image](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-docker-image-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ---
