@@ -60,7 +60,7 @@ begin
 	set j = 1;
 	while j <= 200 do
 		INSERT INTO `zzimkkong`.`reservation`(`description`,`date`, `end_time`, `password`, `start_time`, `user_name`, `space_id`)
-			VALUES('asdf', date(date_add('2025-09-06 00:00:00', interval i minute)), date_add('2025-09-06 00:01:00', interval i minute), '1234', date_add('2025-09-06 00:00:00', interval i minute), 'asdf', i);
+			VALUES('asdf', date(date_add('2025-09-06 00:00:00', interval j minute)), date_add('2025-09-06 00:01:00', interval j minute), '1234', date_add('2025-09-06 00:00:00', interval j minute), 'asdf', i);
 		set j = j + 1;
 	end while;
 	set i = i + 1;
