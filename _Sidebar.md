@@ -15,6 +15,7 @@
 - [DB dummy data loop INSERT](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-dummy-data-INSERT)
 - [서브모듈](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - [docker image](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-docker-image-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [Zzimkkong Time Zone Issue 해결 방안](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Zzimkkong-Time-Zone-Issue-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88)
 ---
 ## 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
