@@ -37,7 +37,7 @@ spring.jpa.properties.hibernate.jdbc.time_zone=Asia/Seoul
 
 EC2 OS의 timezone은 UTC이므로 `LocalDateTime.now()`를 하면 UTC의 현재시간이 나온다. 예약자는 KST기준으로 예약하는데 검증은 UTC 현재시간으로 하니 timezone 이슈가 발생한 것. 1번 설정을 통해 Application상의 timezone을 OS 세팅에 관계없이 KST로 맞춰줄 수 있다. 이로써 이 문제는 해결.
 
-하지만 이제 DB에 `날짜 시간 관련 데이터 저장하거나 가져오는 부분`에서 데이터 정합성(timezone에 따른 날짜 conversion) `간헐적으로` 문제가 발생. 그래서 2번 설정이 필요하게 됨
+하지만 이제 DB에 `날짜 시간 관련 데이터 저장하거나 가져오는 부분`에서 데이터 정합성(timezone에 따른 날짜 conversion) 문제가 `간헐적으로` 발생. 그래서 2번 설정이 필요하게 됨
 
 ## 2번 설정 (좀 깁니다 ㅠ)
 
