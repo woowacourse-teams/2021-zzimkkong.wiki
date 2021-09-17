@@ -83,3 +83,10 @@ Application 재실행 (UTC)
 그렇다면 Application과 DB connection이 맺어질 때, Application Server timezone을 사용하지 않고 `Hibernate`가 `직접적으로 session timezone에 대한 컨트롤`이 들어간다. 그러면 DB connection session이 만들어지는 순간 time zone을 `KST`로 명시해줄 수가 있고, Application이 올라가는 순간 DB와 sync가 즉시 맞아 떨어지게 되는 것이다.
 
 추가로, Hibernate가 직접 session timezone을 컨트롤하기 때문에 DB 서버의 timezone세팅이 어떻게 되어있는지는 `상관이 없다`. 이는 현재 우리가 DB에 날짜 시간 데이터를 `DATETIME` 데이터를 저장하고 있기 때문이다. 참고로 `DATETIME`은 timezone 정보가 없는 날짜 데이터 타입이고(그냥 VARCHAR라고 생각하면 됨) `TIMESTAMP`는 timezone 정보가 포함된 날짜 데이터 타입 (UTC 기준으로 변환하여 저장)이다. 그래서 DB의 timezone setting은 우리 서비스에서는 크게 의미가 없다고 보면 된다.
+
+
+## Reference
+- https://www.baeldung.com/mysql-jdbc-timezone-spring-boot
+- https://moelholm.com/blog/2016/11/09/spring-boot-controlling-timezones-with-hibernate
+- https://coderanch.com/t/729990/frameworks/spring-jpa-properties-hibernate-jdbc
+- http://abh0518.net/tok/?p=652
