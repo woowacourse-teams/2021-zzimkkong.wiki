@@ -53,7 +53,7 @@ EC2 OS의 timezone은 UTC이므로 `LocalDateTime.now()`를 하면 UTC의 현재
 
 즉, 필요한 모든 Bean들이 모두 DI된 후 실행되어야하는 메서드인 것이다.
 
-ZzimkkongApplication에 선언된 @PostConstruct이므로 모든 bean들이 application context에 올라간 후 1번 설정 메서드가 실행될 것이다. 그리고 그 bean들 중에는 `DB 관련 bean들`도 존재할 것이다. @PostConstruct가 선언된 메서드가 실행되기 이전에 DB 관련 bean 등록이 이루어 지는 것이다. 그리고 그 당시의 Application Server의 timezone은 아직 `UTC`이다! (@PostConstruct 실행 이전이기 때문). 그래서 Application이 새로 띄워지면 Application Server의 timezone은 분명히 `KST` 이지만 DB와의 connection에서는 `UTC`로 session timezone이 세팅되는 것이다. 그래서 DB와 데이터를 주고받을 때, `db connection session`은 application과 db사이에 `타임존 간극`이 존재한다고 생각한다. 결과적으로, Application과 DB사이의 날짜 교환이 일어날 때, 날짜 관련 데이터들은 자동으로 변환된다.
+ZzimkkongApplication에 선언된 @PostConstruct이므로 모든 bean들이 application context에 올라간 후 1번 설정 메서드가 실행될 것이다. 그리고 그 bean들 중에는 `DB 관련 bean들`도 존재할 것이다. @PostConstruct가 선언된 메서드가 실행되기 이전에 DB 관련 bean 등록이 이루어 지는 것이다. 그리고 그 당시의 Application Server의 timezone은 아직 `UTC`이다! (@PostConstruct 실행 이전이기 때문). 그래서 Application이 새로 띄워지면 Application Server의 timezone은 분명히 `KST` 이지만 DB와의 connection에서는 `UTC`로 session timezone이 세팅되는 것이다. 그래서 DB와 데이터를 주고받을 때, `db connection session`은 application과 db사이에 `타임존 간극`이 존재한다고 생각한다. 결과적으로, Application과 DB사이의 날짜 교환이 일어날 때, 날짜 관련 데이터들은 자동으로 변환 (time conversion)된다.
 
 ```
 // 흐름
