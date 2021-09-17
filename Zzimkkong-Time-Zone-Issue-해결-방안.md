@@ -3,7 +3,8 @@
 
 # 결론 (최종 해결책)
 
-1. ZzimkkongApplication 클래스에 default timezone 설정
+## 1번 설정
+ZzimkkongApplication 클래스에 default timezone 설정
 
 ```
 // ZzimkkongApplication
@@ -13,8 +14,8 @@ void started() {
 }
 
 ```
-
-1. Spring Boot Profile 설정 (Application - DB 사이 session time zone 설정)
+## 2번 설정
+Spring Boot Profile 설정 (Application - DB 사이 session time zone 설정)
 
 ```
 // application-prod.properties
