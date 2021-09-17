@@ -1,7 +1,7 @@
-# 결론 (최종 해결책)
-
 ***너무 대서사시 였기 때문에, 최종 해결책과 그에 대한 해설로 요약해보았습니다.***
 ### [노션에서 읽기](https://www.notion.so/xrabcde/timezone-5e36ee12a6ce484a8c1809e9e24116f9)
+
+# 결론 (최종 해결책)
 
 1. ZzimkkongApplication 클래스에 default timezone 설정
 
