@@ -98,3 +98,4 @@ HikariPool은 connection의 life cycle을 `max-lifetime` 옵션을 통해 관장
 - https://moelholm.com/blog/2016/11/09/spring-boot-controlling-timezones-with-hibernate
 - https://coderanch.com/t/729990/frameworks/spring-jpa-properties-hibernate-jdbc
 - http://abh0518.net/tok/?p=652
+- https://hyunsoori.tistory.com/2
