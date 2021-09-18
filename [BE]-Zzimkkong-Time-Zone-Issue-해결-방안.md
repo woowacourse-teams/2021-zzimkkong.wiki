@@ -67,14 +67,21 @@ Application 재실행 (UTC)
 
 로그에서 알 수 있듯이 `HikariPool`, `Hibernate`와 같은 DB 관련 설정이 모두 끝나고 난 후에야 `@PostConstruct` 메서드가 실행되는 것을 확인할 수 있다. 그러면 당연히 이 과정속에서 `DB connection session 설정`이 이루어졌을 테고 해당 session의 time zone은 그 당시 application server의 timezone인 `UTC`로 설정 되었을 것이다. 빨간색 WARN 로그에서 확인할 수 있듯이 `time zone setting`이 `가장 마지막`에 이루어진다. 이 부분이 문제가 되는 것이다.
 
-하지만 어느정도 시간이 지나면 (실험 결과 대략 40 ~ 50분, **아래 사진 참고**) timezone sync가 또 자동으로 맞춰지긴 한다. 여태까지 계속 timezone 문제 해결 해오면서, 해결 됐다가 안됐다가 한다고 느꼈던게 이 부분 때문이라고 생각한다.
+~~하지만 어느정도 시간이 지나면 (실험 결과 대략 40 ~ 50분, **아래 사진 참고**) timezone sync가 또 자동으로 맞춰지긴 한다. 여태까지 계속 timezone 문제 해결 해오면서, 해결 됐다가 안됐다가 한다고 느꼈던게 이 부분 때문이라고 생각한다.~~
 
-(**뇌피셜 주의**) 이는 Application과 DB 사이의 커넥션 refresh 주기(?)가 있는 것으로 추정된다. 이부분은 아직 확실하게 밝혀지지 않았다. 하지만 가능성 농후
+~~(**뇌피셜 주의**) 이는 Application과 DB 사이의 커넥션 refresh 주기(?)가 있는 것으로 추정된다. 이부분은 아직 확실하게 밝혀지지 않았다. 하지만 가능성 농후~~ 
 
-![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F4f51f7a6-82d2-4a3c-a1ec-faf85352f012%2FUntitled.png?table=block&id=842ad408-f94f-4171-bfb8-090dda15cba7&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3470&userId=&cache=v2)
-![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0680531d-1e15-45d7-bf26-3bb7fadccb35%2FUntitled.png?table=block&id=65424dc6-83fb-4b50-9205-fa3c80cb3b33&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3470&userId=&cache=v2)
+(뇌피셜 → 오피셜)
 
-하지만 우리가 원하는 것은 Application과 DB의 connection시 timezone sync가 `Application을 띄우는 순간 바로 맞아 떨어지는 것`이다.
+HikariPool은 connection의 life cycle을 `max-lifetime` 옵션을 통해 관장한다. `default`는 `30분`이다. 즉, 30분동안 커넥션을 유지하고 이 시간이 지나면 커넥션 풀의 커넥션들을 `새로운 커넥션`으로 갈아끼운다. 위에 취소선 그어진 뇌피셜이 맞았던 것이다.
+
+이를 실제로 확인해보기 위해서 HikariPool의 max-lifetime 설정을 `1분`으로 설정해주고 실제로 1분이 지나면 커넥션을 갈아끼우는지 실험을 해봤다.
+
+그 결과 아래 사진과 같이 진짜 `1분 후`에 db와의 커넥션이 다시 맺어지면서 time zone 이슈가 해결되는 것을 확인할 수 있다!! 이제서야 모든 비밀이 풀렸다. 이 HikariPool의 max-liftime개념 때문에, 배포후 time zone이 정상화되는데 30분의 시간이 소요됐던 것이다. 그리고 이 텀 때문에, 타임존 문제가 자꾸 오락가락 하는 것 처럼 보였던 것이다.
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F65507c28-0b2c-4e8b-9fdd-67fe628d1fe2%2FUntitled.png?table=block&id=660e0b0f-aaaa-42c4-8fb5-d38705bda793&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3460&userId=&cache=v2)
+
+어찌 됐건, 우리가 원하는 것은 Application과 DB의 connection시 timezone sync가 `Application을 띄우는 순간 바로 맞아 떨어지는 것`이다.
 
 그래서 `2번 설정`이 필요하다!
 
