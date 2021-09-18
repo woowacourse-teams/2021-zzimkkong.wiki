@@ -1,5 +1,4 @@
 ***너무 대서사시 였기 때문에, 최종 해결책과 그에 대한 해설로 요약해보았습니다.***
-### [노션에서 읽기](https://www.notion.so/xrabcde/timezone-5e36ee12a6ce484a8c1809e9e24116f9)
 
 # 결론 (최종 해결책)
 
@@ -85,6 +84,7 @@ Application 재실행 (UTC)
 
 추가로, Hibernate가 직접 session timezone을 컨트롤하기 때문에 DB 서버의 timezone세팅이 어떻게 되어있는지는 `상관이 없다`. 이는 현재 우리가 DB에 날짜 시간 데이터를 `DATETIME` 데이터를 저장하고 있기 때문이다. 참고로 `DATETIME`은 timezone 정보가 없는 날짜 데이터 타입이고(그냥 VARCHAR라고 생각하면 됨) `TIMESTAMP`는 timezone 정보가 포함된 날짜 데이터 타입 (UTC 기준으로 변환하여 저장)이다. 그래서 DB의 timezone setting은 우리 서비스에서는 크게 의미가 없다고 보면 된다.
 
+### [노션에서 읽기](https://www.notion.so/xrabcde/timezone-5e36ee12a6ce484a8c1809e9e24116f9)
 
 ## Reference
 - https://www.baeldung.com/mysql-jdbc-timezone-spring-boot
