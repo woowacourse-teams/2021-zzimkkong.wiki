@@ -158,7 +158,8 @@ Application - DB에서 time conversion이 일어나는지 검사해봤다
 
 모두 sync가 맞아 떨어지는 것을 확인 할 수 있다!!
 
-이 해결책은 `scale-out에 불리`하다. 현재 우리의 해결책은 Application 상에서 단순한 설정으로 OS 환경에 걱정없이 타임존 이슈를 해결할 수 있다. 하지만 OS의 설정변경을 통해 JVM을 컨트롤하는 방법이 OS 마다 다를 수 있고, 매번 새 EC2로 확장할 때 마다 이 번거로운 작업을 해줘야하는게 `구리다`고 생각한다.
+이 해결책은 `scale-out에 불리`하다. OS의 설정변경을 통해 JVM을 컨트롤하는 방법이 OS 마다 다를 수 있고, 매번 새 EC2로 확장할 때 마다 이 번거로운 작업을 해줘야하는 것은 `구리다`고 생각한다.
+현재 우리의 해결책은 Application 상에서 단순한 설정으로 OS 환경에 걱정없이 타임존 이슈를 해결할 수 있기 때문에 더 좋은 해결책이라고 생각한다.
 
 ## Reference
 - https://www.baeldung.com/mysql-jdbc-timezone-spring-boot
