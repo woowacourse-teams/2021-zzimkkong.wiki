@@ -120,12 +120,17 @@ sudo ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
 
 분명히 JVM은 OS의 timezone을 따라간다고 했었는데 왜그럴까? 이론대로라면 JVM도 이제 KST로 바뀌어야하는데, 실험 결과 JVM은 그대로 UTC로 timezone을 설정하고 있었다.
 
-그 이유는 JVM은 OS (**EC2 Ubuntu 기준**)의 timezone을 읽어올 때, /etc/timezone이라는 파일을 읽어서 timezone을 세팅하기 때문이다. 그래서 심볼릭 링크를 통해  OS의 timezone을 변경해줘도 Application이 올라갈 때 JVM의 timezone에 아무런 영향을 주지 못한 것이다. 
+그 이유는 JVM은 OS (**EC2 Ubuntu 기준**)의 timezone을 읽어올 때, /etc/timezone이라는 파일을 읽어서 timezone을 세팅하기 때문이다. 그래서 심볼릭 링크를 통해  OS의 timezone을 변경해줘도 Application이 올라갈 때 JVM의 timezone에 아무런 영향을 주지 못한 것이다.
+즉, `OS 자체의 시간대를 바꾸는 것은 의미가 없다`.
 
 그래서 /etc/timezone이라는 파일을 다음과 같이 변경한 후 재실행 해보았다.
 
 ```
-Etc/UTC -> Asia/Seoul
+// 기존 /etc/timezone 
+Etc/UTC
+
+// 변경 후 /etc/timezone
+Asia/Seoul
 ```
 
 이론대로라면, 이제 JVM은 KST로 세팅되어야하고 결과적으로 이 방법도 현재 우리의 요구사항을 모두 해결해 줄 수 있어야한다. 확인해보자.
