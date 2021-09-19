@@ -91,7 +91,68 @@ HikariPool은 connection의 life cycle을 `max-lifetime` 옵션을 통해 관장
 
 추가로, Hibernate가 직접 session timezone을 컨트롤하기 때문에 DB 서버의 timezone세팅이 어떻게 되어있는지는 `상관이 없다`. 이는 현재 우리가 DB에 날짜 시간 데이터를 `DATETIME` 데이터를 저장하고 있기 때문이다. 참고로 `DATETIME`은 timezone 정보가 없는 날짜 데이터 타입이고(그냥 VARCHAR라고 생각하면 됨) `TIMESTAMP`는 timezone 정보가 포함된 날짜 데이터 타입 (UTC 기준으로 변환하여 저장)이다. 그래서 DB의 timezone setting은 우리 서비스에서는 크게 의미가 없다고 보면 된다.
 
-### [노션에서 읽기](https://www.notion.so/xrabcde/timezone-5e36ee12a6ce484a8c1809e9e24116f9)
+# 번외편
+
+## OS 설정 변경을 통한 Time Zone issue 해결법
+
+요구사항
+
+1. JVM의 time zone은 KST여야 한다 (LocalDateTime.now()의 필요성 때문)
+2.  모든 시간 데이터에 대해서 Time Conversion이 일어나지 않아야 한다
+
+### JVM 타임존 설정 OS (EC2 Ubuntu) 단에서 바꾸기
+
+초기 timezone issue를 해결하기 위한 방법으로 OS의 timezone을 변경하려고 시도한 적 있었다.
+
+정확히 아래와 같은 커맨드로 말이다.
+
+```
+
+sudo rm /etc/localtime
+
+sudo ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+
+```
+
+분명히 OS가 KST로 바뀌었음을 두눈 으로 확인도 했었다.
+
+그런데, 이 방법으로 해결되지 않았다.
+
+분명히 JVM은 OS의 timezone을 따라간다고 했었는데 왜그럴까? 이론대로라면 JVM도 이제 KST로 바뀌어야하는데, 실험 결과 JVM은 그대로 UTC로 timezone을 설정하고 있었다.
+
+그 이유는 JVM은 OS (**EC2 Ubuntu 기준**)의 timezone을 읽어올 때, /etc/timezone이라는 파일을 읽어서 timezone을 세팅하기 때문이다. 그래서 심볼릭 링크를 통해  OS의 timezone을 변경해줘도 Application이 올라갈 때 JVM의 timezone에 아무런 영향을 주지 못한 것이다. 
+
+그래서 /etc/timezone이라는 파일을 다음과 같이 변경한 후 재실행 해보았다.
+
+```
+Etc/UTC -> Asia/Seoul
+```
+
+이론대로라면, 이제 JVM은 KST로 세팅되어야하고 결과적으로 이 방법도 현재 우리의 요구사항을 모두 해결해 줄 수 있어야한다. 확인해보자.
+
+### 1번 요구사항
+
+- 예약 현재시간 이전 validation
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbcc37795-cf23-48e7-b1ce-e1df8131cb4f%2FUntitled.png?table=block&id=3ca7a0b5-3334-44c9-aae6-35608309c133&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3460&userId=&cache=v2)
+
+예약을 생성했을 때, 제대로 검증함을 확인할 수 있다!
+
+### 2번 요구사항
+
+Application - DB에서 time conversion이 일어나는지 검사해봤다
+
+- Application -> DB
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2fb61022-cbc2-46f4-9e86-0331c555dd5c%2FUntitled.png?table=block&id=a65a84d9-0453-4359-ba9e-f66a526e4ce6&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3460&userId=&cache=v2)
+
+- DB -> Application
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fae12561c-2b67-4449-b1d8-d9a9a2d90435%2FUntitled.png?table=block&id=dc5e830b-8ffe-4cd4-bd17-21723e6d19fd&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=3460&userId=&cache=v2)
+
+모두 sync가 맞아 떨어지는 것을 확인 할 수 있다!!
+
+이 해결책은 `scale-out에 불리`하다. 현재 우리의 해결책은 Application 상에서 단순한 설정으로 OS 환경에 걱정없이 타임존 이슈를 해결할 수 있다. 하지만 OS의 설정변경을 통해 JVM을 컨트롤하는 방법이 OS 마다 다를 수 있고, 매번 새 EC2로 확장할 때 마다 이 번거로운 작업을 해줘야하는게 `구리다`고 생각한다.
 
 ## Reference
 - https://www.baeldung.com/mysql-jdbc-timezone-spring-boot
