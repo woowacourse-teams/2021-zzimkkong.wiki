@@ -141,6 +141,7 @@ Etc/UTC -> Asia/Seoul
 ### 2번 요구사항
 
 Application - DB에서 time conversion이 일어나는지 검사해봤다
+이는 공간 생성을 통해서 실험 해보았다. available start time: 07:00, available end time: 23:00
 
 - Application -> DB
 
