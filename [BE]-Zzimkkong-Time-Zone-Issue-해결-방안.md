@@ -18,7 +18,7 @@ Spring Boot Profile 설정 (Application - DB 사이 session time zone 설정)
 
 ```
 // application-prod.properties
-app.datasource.master.url=jdbc:mysql://192.168.1.238:3306/zzimkkong?characterEncoding=UTF-8&useLegacyDatetimeCode=false
+app.datasource.master.url=jdbc:mysql://[DB서버IP]:3306/zzimkkong?characterEncoding=UTF-8&useLegacyDatetimeCode=false
 …
 spring.jpa.properties.hibernate.jdbc.time_zone=Asia/Seoul
 
