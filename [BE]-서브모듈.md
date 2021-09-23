@@ -61,12 +61,12 @@ iv) **젠킨스와의 연동은 문서 하단에 별도로 추가 서술한다.*
 
 ### case 1. 레포지토리를 클론 받는 경우
 
-i) 클론 옵션에 `—-recurse—submodules`을 붙여준다.
+i) 클론 옵션에 `--recurse-submodules`을 붙여준다.
 
-- `git clone —-recurse—submodules ${슈퍼 프로젝트 레포지토리 Url}`
+- `git clone --recurse-submodules ${슈퍼 프로젝트 레포지토리 Url}`
 
 ``` bash
-$ git clone —-recurse—submodules https://github.com/woowacourse-teams/2021-zzimkkong.git
+$ git clone --recurse-submodules https://github.com/woowacourse-teams/2021-zzimkkong.git
 ```
 <br/>
 
