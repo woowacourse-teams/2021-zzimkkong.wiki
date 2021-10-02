@@ -1,6 +1,24 @@
-# `Button`
+# `Drawer`
+## API
+### `Drawer`
+|Property|Description|Type|Default|
+|------|---|---|---|
+|`open`|`true`일 경우 Drawer가 열립니다.|`boolean`|`false`|
+|`onClose`|`open`을 `false` 상태로 변경하는 함수를 지정한다.|`() => void`||
+|`placement`|Drawer가 나올 위치를 지정합니다.|<code>'left' &#124; 'right' &#124; 'top' &#124; 'bottom'?</code>|`'bottom'`|
+|`maxwidth`|Drawer의 최대 가로 길이를 지정합니다.|<code>number &#124; string?</code>|`'64rem'`|
 
-# `Input`
+### `Drawer.CloseButton`
+- `닫기` 버튼 컴포넌트이며, 원하는 위치에 두면 됩니다. 클릭 시 Drawer가 닫힙니다.
+
+### `Drawer.Inner`
+- padding이 적용된 Wrapper 컴포넌트입니다.
+
+### `Drawer.Header`
+- Drawer의 상단에 Header를 배치할 수 있는 컴포넌트입니다. Row Flexbox이며 `justify-content: space-between`이 적용되어 있습니다.
+
+### `Drawer.HeaderText`
+- `Drawer.Header` 내부에서 사용하기 좋은 텍스트 컴포넌트입니다.
 
 # `Panel`
 ## API
