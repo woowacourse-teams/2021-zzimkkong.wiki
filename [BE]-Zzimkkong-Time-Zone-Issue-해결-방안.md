@@ -5,7 +5,8 @@
 과거 수많은 타임존 역경을 헤쳐오며 우리는 우리의 문제 상황을 정확하게 파악할 수 있게 되었다. 그리고 나름대로 우리만의 괜찮은 해법도 적용해서 해결했다. 
 그 과정은 아래 [과거의 유물들](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-Zzimkkong-Time-Zone-Issue-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88#%EA%B3%BC%EA%B1%B0%EC%9D%98-%EC%9C%A0%EB%AC%BC%EB%93%A4)들 파트에 나와있으니 확인 바란다.
 
-최종 해결법은 **허무하게도** 다음과 같다.
+결론적으로, 최종 해결법은 **허무하게도** 다음과 같다.
+
 ```
 public static void main(String[] args) {
     TimeZone.setDefault(TimeZone.getTimeZone("Asia/Seoul"));
