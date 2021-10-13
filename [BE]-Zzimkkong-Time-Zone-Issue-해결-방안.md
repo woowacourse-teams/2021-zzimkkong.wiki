@@ -15,15 +15,41 @@ public static void main(String[] args) {
 ```
 
 단순히 @PostConstruct를 안쓰고 timezone setting을 application run 전에 해주면 되는 것이었다.... 
-TimeZone 클래스는 내부적으로 다음과 같은 default time zone `static field`를 가지고있다
+TimeZone 클래스는 내부적으로 다음과 같은 default time zone `static` field를 가지고있다
 
 ```
 private static volatile TimeZone defaultTimeZone;
 ```
 
-그리고 `TimeZone.setDefault()`메서드는 해당 필드에 대한 setter이다. static field 이기 때문에 단순히 application이 실행에 들어가기 전에 setting만 해주면 되는 것이었다...
+그리고 `TimeZone.setDefault()`메서드는 해당 필드에 대한 setter이다. static field 이기 때문에 단순히 application이 구동 (run)에 들어가기 전에 setting만 해주면 되는 것이었다...
 
-너무 명백한 기초적인 사실이다. 이미 모든 상황을 이해하고 있었음에도 왜 진작에 이렇게 생각 못했을까. 
+실험결과는 당연히 잘된다!!!!
+
+### Application 구동
+***Application을 구동할 때 타임존 설정 과정이 어떻게 되는지 로그를 직접 찍어봤다***
+
+```
+// 흐름
+(JVM) default timezone setting -> application context (DB connection session time zone setting) -> app running
+```
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa04d5d4a-8b2e-4e74-a2bc-7f26d86e4a9e%2FUntitled.png?table=block&id=035277af-0a67-430b-8fc4-d49a845586d3&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=2000&userId=&cache=v2)
+
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6ab1ec7c-9e6d-4811-9197-782e380fb3d7%2FUntitled.png?table=block&id=80b6afe1-8c2a-4c63-9efe-066beeb11f0c&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=2000&userId=&cache=v2)
+
+
+### 예약 시 time sync 확인
+예약 시작 시간: 오후 1시 10분 (13:10)
+예약 끝나는 시간: 오후 1시 40분 (13:40)
+
+#### save와 find 로직시 time sync 확인
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6a937282-5bac-41de-8de4-3d2f34bb881b%2FUntitled.png?table=block&id=0be43187-0c83-4431-b1b4-21a442b4ea93&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=2000&userId=&cache=v2)
+
+#### DB에 저장상태 확인
+![](https://xrabcde.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F41f5830c-596a-4233-9225-d697227a8359%2FUntitled.png?table=block&id=83fa11d8-23dc-457e-8eb7-8f2d4500a82e&spaceId=d9e17e1a-9882-40c9-9ea1-07c3580c4f7c&width=2000&userId=&cache=v2)
+
+
+너무 명백한 기초적인 사실이었다. 이미 모든 상황을 이해하고 있었음에도 왜 진작에 이렇게 생각 못했을까. 
 그 이유는 구글링해서 나온 지식을 비판적으로 수용하지않고 그대로 적용하려고만 생각했기 때문이 아닐까 (=`@PostConstruct`의 ~무지성~ 적용). 구글링에 의존하되 그 마법같은 해결법을 마법으로만 남겨놓으면 안되겠다는 생각이 들었다. 우리 모두 항상 조심합시다!!
 
 마지막으로 해당 해결책에 대한 인사이트를 주신 당근마켓 플랫폼 서버 개발팀 모 개발자님께 감사의 말씀을 전합니다. 깨우침을 주셔서 정말 감사합니다...
