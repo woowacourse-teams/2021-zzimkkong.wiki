@@ -2,6 +2,36 @@
 
 # 결론 (최종 해결책)
 
+과거 수많은 타임존 역경을 헤쳐오며 우리는 우리의 문제 상황을 정확하게 파악할 수 있게 되었다. 그리고 나름대로 우리만의 괜찮은 해법도 적용해서 해결했다. 
+그 과정은 아래 [과거의 유물들](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-Zzimkkong-Time-Zone-Issue-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88#%EA%B3%BC%EA%B1%B0%EC%9D%98-%EC%9C%A0%EB%AC%BC%EB%93%A4)들 파트에 나와있으니 확인 바란다.
+
+최종 해결법은 **허무하게도** 다음과 같다.
+```
+public static void main(String[] args) {
+    TimeZone.setDefault(TimeZone.getTimeZone("Asia/Seoul"));
+    SpringApplication.run(ZzimkkongApplication.class, args);
+}
+```
+
+단순히 @PostConstruct를 안쓰고 timezone setting을 application run 전에 해주면 되는 것이었다.... 
+TimeZone 클래스는 내부적으로 다음과 같은 default time zone `static field`를 가지고있다
+
+```
+private static volatile TimeZone defaultTimeZone;
+```
+
+그리고 `TimeZone.setDefault()`메서드는 해당 필드에 대한 setter이다. static field 이기 때문에 단순히 application이 실행에 들어가기 전에 setting만 해주면 되는 것이었다...
+
+너무 명백한 기초적인 사실이다. 이미 모든 상황을 이해하고 있었음에도 왜 진작에 이렇게 생각 못했을까. 
+그 이유는 구글링해서 나온 지식을 비판적으로 수용하지않고 그대로 적용하려고만 생각했기 때문이 아닐까 (=`@PostConstruct`의 ~무지성~ 적용). 구글링에 의존하되 그 마법같은 해결법을 마법으로만 남겨놓으면 안되겠다는 생각이 들었다. 우리 모두 항상 조심합시다!!
+
+마지막으로 해당 해결책에 대한 인사이트를 주신 당근마켓 플랫폼 서버 개발팀 모 개발자님께 감사의 말씀을 전합니다. 깨우침을 주셔서 정말 감사합니다...
+
+# 과거의 유물들
+
+#### 아래의 설명은 찜꽁이 겪은 타임존 문제 상황에 대한 이해의 용도로 읽어주시길 바랍니다.
+#### 어떠한 문제상황이 있었고, 이에 대한 원인을 파악하고 이해하는 과정 정도로 이해해주시면 될 것 같습니다.
+
 ## 1번 설정
 ZzimkkongApplication 클래스에 default timezone 설정
 
