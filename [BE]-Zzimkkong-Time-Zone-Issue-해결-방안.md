@@ -40,6 +40,7 @@ private static volatile TimeZone defaultTimeZone;
 
 ### 예약 시 time sync 확인
 예약 시작 시간: 오후 1시 10분 (13:10)
+
 예약 끝나는 시간: 오후 1시 40분 (13:40)
 
 #### save와 find 로직시 time sync 확인
