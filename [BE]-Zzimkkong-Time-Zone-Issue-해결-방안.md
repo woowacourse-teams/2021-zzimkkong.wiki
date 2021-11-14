@@ -224,6 +224,7 @@ available start time: 07:00, available end time: 23:00
 ## Reference
 - https://www.baeldung.com/mysql-jdbc-timezone-spring-boot
 - https://moelholm.com/blog/2016/11/09/spring-boot-controlling-timezones-with-hibernate
+- https://docs.jboss.org/hibernate/orm/5.4/userguide/html_single/Hibernate_User_Guide.html#basic-datetime-time-zone
 - https://coderanch.com/t/729990/frameworks/spring-jpa-properties-hibernate-jdbc
 - http://abh0518.net/tok/?p=652
 - https://hyunsoori.tistory.com/2
