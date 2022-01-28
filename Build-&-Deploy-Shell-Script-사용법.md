@@ -13,8 +13,8 @@ $ sh src/main/resources/config/build.sh [local 상에서 KEY-zzimkkong.pem 위�
 ## 예시
 ```
 # prod application 배포 (Port 8080)
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem/ prod
+$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem prod
 
 # dev application 배포 (Port 8081)
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem/ dev
+$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev
 ```
