@@ -23,7 +23,7 @@ $ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem prod
 # dev application 배포 (Port 8081)
 $ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev
 
-# dev application 배포 (Port 8081) + No test & No ascii doctor (Fast Build)
+# dev application 배포 (Port 8081) + NO test & ascii doctor (Fast Build)
 $ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev -x
 
 or
