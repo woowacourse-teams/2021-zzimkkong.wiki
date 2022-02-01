@@ -7,14 +7,26 @@
 - 실행 시 다음 포맷을 지켜서 실행한다
 
 ```
-$ sh src/main/resources/config/build.sh [local 상에서 KEY-zzimkkong.pem 위치] [Application Profile (i.e. prod / dev)]
+$ sh src/main/resources/config/build.sh [KEY-zzimkkong.pem Path] [Application Profile] [Build Option (Optional)]
 ```
 
+- KEY-zzimkkong.pem Path: 내 컴퓨터에서 `KEY-zzimkkong.pem`이 위치한 경로
+- Application Profile: `prod` (상용 배포) / `dev` (개발 배포)
+- Build Option (Optional): `-x` (테스트 없이 빌드 수행)
+
 ## 예시
+
 ```
 # prod application 배포 (Port 8080)
 $ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem prod
 
 # dev application 배포 (Port 8081)
 $ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev
+
+# dev application 배포 (Port 8081) + No test & ascii doctor (Fast Build)
+$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev -x
+
+or
+
+$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev -X
 ```
