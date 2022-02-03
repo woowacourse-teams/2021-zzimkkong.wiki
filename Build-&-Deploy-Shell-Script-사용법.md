@@ -4,7 +4,7 @@
 
 # 배포 전 체크 리스트
 - [ ] 배포할 때 현재 working directory가 `2021-zzimkkong/backend`인가?
-- [ ] 내 Public IP가 서버의 AWS 보안그룹 (SG-DEFAULT)에 등록이 되어있는가?
+- [ ] 내 Public IP가 서버 EC2의 AWS 보안그룹 (SG-DEFAULT)에 등록이 되어있는가?
 - [ ] 현재 소스 코드가 내가 배포하고자 하는 소스가 확실한가? (코드 수정사항 확인, 브랜치 확인, ...)
 
 # 실행 방법
