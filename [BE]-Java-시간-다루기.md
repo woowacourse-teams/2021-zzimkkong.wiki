@@ -128,13 +128,15 @@ ZonedDateTime zonedDateTime = ZonedDateTime.of(dateTime, ZoneId.of("Asia/Seoul")
 - 이 로직은 TimeZoneUtils의 convert 메서드에 구현되어있다
 - 이런 Zone에 따른 변환과정이 이해가 가기 시작했다면 이제 타임존관련 코드는 가소로울 것
 
-### Reference
-
-- https://jojoldu.tistory.com/361
-
 ## 비교
 
 - `isAfter`, `isBefore`, `isEqual` 세가지 메서드 존재
 - `between`도 있음
 - 예약 일시를 비교하는 로직이 필요할 때 위의 메서드들을 조합해서 구현 가능 (e.g. 예약 가능한 시간인지 검증하는 로직)
 - 예시: Reservation Enttiy의 `hasConflictWith` 메서드 참고
+
+
+### Reference
+
+- https://jojoldu.tistory.com/361
+- JavaDoc 
