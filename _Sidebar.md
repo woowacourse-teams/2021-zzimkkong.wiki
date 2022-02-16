@@ -7,7 +7,7 @@
 - [EC2 Ubuntu](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-EC2-Ubuntu)  
 - [Jenkins](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-Jenkins)  
 - [JWT](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-JWT)  
-- [LocalDate & LocalDateTime 정리](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-LocalDate-&-LocalDateTime-%EC%A0%95%EB%A6%AC)  
+- [Java 시간 다루기](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-Java-%EC%8B%9C%EA%B0%84-%EB%8B%A4%EB%A3%A8%EA%B8%B0)  
 - [정규표현식 (Regular Expression)](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D-(Regular-Expression))  
 - [DB flyway](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-flyway)
 - [DB 백업](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-DB-%EB%B0%B1%EC%97%85)
