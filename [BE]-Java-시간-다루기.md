@@ -1,3 +1,7 @@
+# LocalDateTime
+- 타임존 정보가 없는 datetime
+- 서버 내부에서는 모든 LocalDateTime 데이터는 UTC로 간주한다
+
 ## 객체 생성
 
 - 기본적인 생성은 정적 팩토리 메서드 패턴을 통해서 생성 가능
@@ -83,6 +87,46 @@ public class ReservationFindAllResponse {
     …
 }
 ```
+
+# ZonedDateTime
+- 타임존 정보를 포함한 datetime
+- `LocalDateTime + TimeZone`의 결합 형태라고 생각하면 된다
+
+## 객체 생성
+
+```
+// LocalDateTime에 timezone 정보를 입혀서 생성
+LocalDateTime dateTime = LocalDateTime.now();
+ZonedDateTime zonedDateTime = dateTime.atZone(TimeZone.getTimeZone("Asia/Seoul").toZoneId()); 
+
+// 즉, zonedDateTime은 dateTime이 한국 시간대임을 나타내고있는 시간데이터 객체
+
+// 팩토리 메서드도 있다
+ZonedDateTime zonedDateTime = ZonedDateTime.of(dateTime, ZoneId.of("Asia/Seoul"))
+```
+
+## 변환하기
+
+```
+// step
+1 LocalDateTime dateTime = LocalDateTime.now();
+2 ZonedDateTime zonedDateTimeKST = ZonedDateTime.of(dateTime, ZoneId.of("Asia/Seoul"));
+3 ZonedDateTime zonedDateTimeUTC = zonedDateTimeKST.withZoneSameInstant(ZoneId.of("UTC")); // 다른 타임존으로 변환된 ZonedDateTime
+4 LocalDateTime dateTimeConverted = zonedDateTimeUTC.toLocalDateTime();
+```
+
+- 위의 변환이 의미하는 바를 구체적인 예시로 풀어서 설명하면 다음과 같다:
+
+```
+// 위와 비교해서 보세요
+1 LocalDateTime dateTime = 2022-02-17 10:00:00 // 순수한 DateTime (어떠한 타임존 정보도 없다. 걍 2022년 2월 17일 오전 10시)
+2 ZonedDateTime zonedDateTimeKST = 한국 2022-02-17 10:00:00
+3 ZonedDateTime zonedDateTimeUTC = 한국 2022-02-17 10:00:00을 UTC로 변환한 시간. 즉, UTC 2022-02-17 01:00:00 입니다 (한국은 UTC 표준 시간대 보다 9시간 앞선다)
+4 LocalDateTime dateTimeConverted = 2022-02-17 01:00:00
+```
+
+- 이 로직은 TimeZoneUtils의 convert 메서드에 구현되어있다
+- 이런 Zone에 따른 변환과정이 이해가 가기 시작했다면 이제 타임존관련 코드는 가소로울 것
 
 ### Reference
 
