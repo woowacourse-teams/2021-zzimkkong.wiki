@@ -24,6 +24,6 @@
 ## 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
 - [시맨틱 버저닝](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-Semantic-Versioning)
-- [build-fe.sh 사용법](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-build-fe.sh-%EC%82%AC%EC%9A%A9%EB%B2%95))
+- [build-fe.sh 사용법](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-build-fe.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ---
