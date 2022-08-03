@@ -1,6 +1,6 @@
 # 개요
 - 로컬에서 실행하면 yarn 빌드 > S3 배포까지 이어지는 스크립트
-- **CloudFront Cache Invalidation**은 권한이 없으므로 AWS console login후 수동으로 실행한다!
+### - **CloudFront Cache Invalidation**은 AWS CLI로 조작할 권한이 없으므로 AWS console login후 수동으로 실행한다!
 - 서버 IP 노출 위험때문에 스크립트는 (backend) 서브모듈 안에 존재 (`build-fe.sh`)
 
 # 배포 전 체크 리스트
