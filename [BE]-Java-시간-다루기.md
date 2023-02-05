@@ -1,6 +1,6 @@
 # LocalDateTime
 - 타임존 정보가 없는 datetime
-- 서버 내부에서는 모든 LocalDateTime 데이터는 UTC로 간주한다
+- 찜꽁 서버 내부에서는 모든 LocalDateTime 데이터는 UTC로 간주한다
 
 ## 객체 생성
 
