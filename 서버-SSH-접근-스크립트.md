@@ -30,6 +30,7 @@ $ zzimkkong
 ```
 
 3. `zzimkkong key` command로 `KEY-zzimkkong.pem` 경로 설정
+- `KEY-zzimkkong.pem` 가 없다면 찜꽁팀에 문의해주세요
 ```
 $ zzimkkong key
 Enter the zzimkkong pem key path (e.g. ~/KEY-zzimkkong.pem):
