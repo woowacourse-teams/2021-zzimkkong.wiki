@@ -40,6 +40,7 @@ ok. zzimkkong pem key path set
 ```
 
 4. zzimkkong command 사용
+- ***사용 전, zzimkkong instance 의 AWS Security Group (SG_DEFAULT) 에 본인 네트워크 IP가 등록되어 있는지 반드시 확인!!!!***
 ```
 $ zzimkkong server <- application server ssh 접속
 $ zzimkkong db <- database server ssh 접속
