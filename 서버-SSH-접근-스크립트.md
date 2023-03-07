@@ -11,7 +11,7 @@
 
 ## 사용법
 1. [링크](https://github.com/zzimkkong/infra-appender/blob/main/zzimkkong)에서 zzimkkong exec 파일 다운로드
-    - `https://github.com/zzimkkong` organization 에 권한이 있어야 접근 가능합니다. 만약 권한이 필요하다면 찜꽁팀에 문의해주세요.
+  - `https://github.com/zzimkkong` organization 에 권한이 있어야 접근 가능합니다. 만약 권한이 필요하다면 찜꽁팀에 문의해주세요.
 2. 해당 파일을 커맨드로 사용할 수 있도록 PATH 에 추가
 
 ```
@@ -30,7 +30,7 @@ $ zzimkkong
 ```
 
 3. `zzimkkong key` command로 `KEY-zzimkkong.pem` 경로 설정
-- `KEY-zzimkkong.pem` 가 없다면 찜꽁팀에 문의해주세요
+  - `KEY-zzimkkong.pem` 가 없다면 찜꽁팀에 문의해주세요
 ```
 $ zzimkkong key
 Enter the zzimkkong pem key path (e.g. ~/KEY-zzimkkong.pem):
