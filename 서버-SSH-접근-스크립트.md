@@ -1,6 +1,6 @@
 # Linux Expect Script
 - CLI 상호작용 자동화용 스크립트 (Tcl 스크립트 언어의 확장판)
-- SSH, SFTP, SSH 작업 등 자동화 가능
+- SSH, SFTP 작업 등 자동화 가능
 
 ### 참고
 - https://www.digitalocean.com/community/tutorials/expect-script-ssh-example-tutorial
