@@ -6,8 +6,8 @@
 - https://www.digitalocean.com/community/tutorials/expect-script-ssh-example-tutorial
 
 # [ZZIMKKONG 서버 접근 스크립트](https://github.com/zzimkkong/infra-appender/blob/main/zzimkkong)
-- local에서 remote zzimkkong 서버로 ssh 접근을 용이하게 하기 위한 expect script
-- 추후 용이한 기능들을 덧붙여 나갈 예정 (e.g. local에서 서버 로그 파일 확인 및 다이렉트 다운로드)
+- local에서 remote zzimkkong 서버를 쉽게 다루기 위한 expect script
+- 2023.03.08 기준, 서버 ssh 접근 (`zzimkkong server`, `zzimkkong db`, 로그 파일 다운로드 기능 (`zzimkkong logs`) 존재
 
 ## 사용법
 1. [링크](https://github.com/zzimkkong/infra-appender/blob/main/zzimkkong)에서 zzimkkong exec 파일 다운로드
@@ -44,4 +44,5 @@ ok. zzimkkong pem key path set
 ```
 $ zzimkkong server <- application server ssh 접속
 $ zzimkkong db <- database server ssh 접속
+$ zzimkkong logs <- server log 다운로드 (본인 local `~/Downloads` 로 로그파일 다운로드)
 ```
