@@ -12,6 +12,16 @@
 ## 사용법
 1. [링크](https://github.com/zzimkkong/infra-appender/blob/main/zzimkkong)에서 zzimkkong exec 파일 다운로드
   - `https://github.com/zzimkkong` organization 에 권한이 있어야 접근 가능합니다. 만약 권한이 필요하다면 찜꽁팀에 문의해주세요.
+
+```
+1. 링크 접속 (GitHub UI)
+2. 우측 상단, `Raw` 버튼 클릭
+3. raw source page 에서 우클릭
+4. Save as...
+5. 다운로드된 파일 우클릭 > 정보 가져오기 > 이름에서 확장자 `.txt` 부분 제거
+6. `chmod 700 zzimkkong` 커맨드로 파일 권한 수정
+```
+
 2. 해당 파일을 커맨드로 사용할 수 있도록 PATH 에 추가
 
 ```
@@ -19,7 +29,7 @@ $ vim ~/.zshrc
 
 ... (생략)
 # 추가
-export PATH="zzimkkong/파일/다운받은/디렉터리/경로:$PATH" 
+export PATH="zzimkkong/파일이/존재하는/디렉터리/경로:$PATH" 
 ~
 
 $ source ~/.zshrc
