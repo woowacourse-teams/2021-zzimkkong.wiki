@@ -6,7 +6,7 @@
 - https://www.digitalocean.com/community/tutorials/expect-script-ssh-example-tutorial
 
 # [ZZIMKKONG 서버 접근 스크립트](https://github.com/zzimkkong/infra-appender/blob/main/zzimkkong)
-- local에서 remote zzimkkong 서버를 쉽게 다루기 위한 expect script (Zzimkkong CLI aka ZCLI)
+- local에서 remote zzimkkong 서버를 쉽게 다루기 위한 expect script (Zzimkkong CLI)
 - zzimkkong server IP 정보가 담겨있기 때문에 **외부로 유출 금지**
 - 2023.03.08 기준, 서버 ssh 접근 (`zzimkkong server`, `zzimkkong db`, 로그 파일 다운로드 기능 (`zzimkkong logs`) 존재
 
