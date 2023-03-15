@@ -50,4 +50,14 @@ $ sudo service mysql status
 
 - [ ] AWS Console 접근해서 EC2 상태, 모니터링 지표 체크
 - [ ] SSL certificate (letsencrypt) 만료 상황 체크
+```
+# LOCAL
+$ zzimkkong server
+
+... zzimkkong server ssh 접속 ...
+
+# EC2
+$ sudo openssl x509 -dates -noout -in /etc/letsencrypt/live/zzimkkong.com/cert.pem
+```
 - [ ] Dynadot 도메인 (zzimkkong.com) 갱신 체크
+  - 찜꽁 팀원들에게 문의
