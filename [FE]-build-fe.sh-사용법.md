@@ -25,8 +25,8 @@ $ sh ../backend/src/main/resources/config/build-fe.sh [KEY-zzimkkong.pem Path] [
 
 ```
 # prod application 배포 (s3://zzimkkong-bucket)
-$ sh ../backend/src/main/resources/config/build-fe.sh ~/KEY-zzimkkong.pem prod
+$ sh ../backend/src/main/resources/config/build-fe.sh ~/.ssh/KEY-zzimkkong.pem prod
 
 # dev application 배포 (s3://zzimkkong-bucket-dev)
-$ sh ../backend/src/main/resources/config/build-fe.sh ~/KEY-zzimkkong.pem dev
+$ sh ../backend/src/main/resources/config/build-fe.sh ~/.ssh/KEY-zzimkkong.pem dev
 ```
