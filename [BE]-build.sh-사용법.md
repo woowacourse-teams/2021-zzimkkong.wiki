@@ -24,15 +24,15 @@ $ sh src/main/resources/config/build.sh [KEY-zzimkkong.pem Path] [Application Pr
 
 ```
 # prod application 배포 (Port 8080)
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem prod
+$ sh src/main/resources/config/build.sh ~/.ssh/KEY-zzimkkong.pem prod
 
 # dev application 배포 (Port 8081)
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev
+$ sh src/main/resources/config/build.sh ~/.ssh/KEY-zzimkkong.pem dev
 
 # dev application 배포 (Port 8081) + NO test & ascii doctor (Fast Build)
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev -x
+$ sh src/main/resources/config/build.sh ~/.ssh/KEY-zzimkkong.pem dev -x
 
 or
 
-$ sh src/main/resources/config/build.sh ~/KEY-zzimkkong.pem dev -X
+$ sh src/main/resources/config/build.sh ~/.ssh/KEY-zzimkkong.pem dev -X
 ```
