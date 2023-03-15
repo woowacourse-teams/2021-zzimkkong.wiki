@@ -2,7 +2,7 @@
 - [ ] `2021-zzimkkong` 계정으로 AWS Console 접근 할 수 있도록 세팅
 - [ ] 내 Public IP 서버 EC2의 AWS 보안그룹 (SG-DEFAULT)에 등록
 - [ ] [Zzimkkong CLI](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/zzimkkong-CLI-(expect-script)) 설치
-- [ ] Slack [zzimkkong workspace](zzimkkong.slack.com) 조인
+- [ ] Slack [zzimkkong workspace](https://zzimkkong.slack.com) 조인
   - 찜꽁 팀원들에게 문의
 
 # 시나리오
