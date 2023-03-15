@@ -26,7 +26,7 @@
 3. 해당 시간대에 로그들 보며 디버깅
 
 ## Slack 에러 알람 없이 서비스 장애 상황 발생
-1. zzimkkong CLI 의 `zzimkkong server` 커맨드로 서버 접근하여 Application 상태 확인
+- [ ] zzimkkong CLI 의 `zzimkkong server` 커맨드로 서버 접근하여 Application 상태 체크
 
 ```
 $ ps aux | grep java
@@ -35,7 +35,7 @@ PROD application -> 8080 port
 DEV application -> 8081 port
 ```
 
-2. zzimkkong CLI 의 `zzimkkong db` 커맨드로 서버 접근하여 DB 상태 확인
+- [ ] zzimkkong CLI 의 `zzimkkong db` 커맨드로 서버 접근하여 DB 상태 체크
 
 ```
 $ ps aux | grep mysql
@@ -45,4 +45,4 @@ or
 $ sudo service mysql status
 ```
 
-3. AWS Console 접근해서 EC2 상태, 모니터링 지표 확인
+- [ ] AWS Console 접근해서 EC2 상태, 모니터링 지표 체크
