@@ -25,7 +25,7 @@
 
 ## VOC 발생
 1. 이슈 발생 날짜, 시간대 확인
-2. zzimkkong CLI 의 `zzimkkong logs` 커맨드로 로그 다운로드
+2. zzimkkong CLI 의 `zzimkkong logs` 커맨드로 적절한 로그 다운로드
 3. 해당 시간대에 로그들 보며 디버깅
 
 ## 기타
