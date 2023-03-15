@@ -18,7 +18,8 @@
 ```
 
 2. `Trace ID` 부분 발췌
-3. zzimkkong CLI 의 `zzimkkong logs` 커맨드로 라이브 로그 파일 (i.e. `zzimkkong.log`) 다운로드
+3-1. 알람 발생 하고 `바로` 디버깅 하는 경우 - zzimkkong CLI 의 `zzimkkong logs` 커맨드로 라이브 로그 파일 (i.e. `zzimkkong.log`) 다운로드
+3-2. 알람 발생 하고 `시간이 좀 지나서` 디버깅 하는 경우 - zzimkkong CLI 의 `zzimkkong logs` 커맨드로 에러 발생 날짜의 로그 폴더 다운로드
 4. 다운받은 로그 파일에서 해당 `Trace ID` 로 검색하여 디버깅
 
 ## VOC 발생
