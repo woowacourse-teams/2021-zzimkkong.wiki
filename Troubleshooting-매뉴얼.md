@@ -26,14 +26,16 @@
 2. zzimkkong CLI 의 `zzimkkong logs` 커맨드로 해당 날짜 로그 폴더 다운로드
 3. 해당 시간대에 로그들 보며 디버깅
 
-## Slack 에러 알람 없이 서비스 장애 상황 발생
-- [ ] zzimkkong CLI 의 `zzimkkong server` 커맨드로 서버 접근하여 Application 상태 체크
+## 기타
+- [ ] zzimkkong CLI 의 `zzimkkong server` 커맨드로 서버 접근하여 Application, nginx 상태 체크
 
 ```
 $ ps aux | grep java
 
 PROD application -> 8080 port
 DEV application -> 8081 port
+
+$ systemctl status nginx
 ```
 
 - [ ] zzimkkong CLI 의 `zzimkkong db` 커맨드로 서버 접근하여 DB 상태 체크
@@ -47,3 +49,5 @@ $ sudo service mysql status
 ```
 
 - [ ] AWS Console 접근해서 EC2 상태, 모니터링 지표 체크
+- [ ] SSL certificate (letsencrypt) 만료 상황 체크
+- [ ] Dynadot 도메인 (zzimkkong.com) 갱신 체크
