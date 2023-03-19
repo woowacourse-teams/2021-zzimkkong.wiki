@@ -1,6 +1,6 @@
 # ✅ 찜꽁 ✅
 [🏡 Home](https://github.com/woowacourse-teams/2021-zzimkkong/wiki)  
-
+[작업 프로세스](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EC%9E%91%EC%97%85-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 ---
 ## 🛠 백엔드
 - [API 문서화](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-API-%EB%AC%B8%EC%84%9C%ED%99%94)  
