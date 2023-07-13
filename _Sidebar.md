@@ -25,6 +25,7 @@
 - [build.sh 사용법](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-build.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [zzimkkong CLI](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/zzimkkong-CLI-(expect-script))
 - [Troubleshooting 매뉴얼](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Troubleshooting-%EB%A7%A4%EB%89%B4%EC%96%BC)
+- [Application local 실행](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Application-local-%EC%8B%A4%ED%96%89)
 ---
 ## 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
