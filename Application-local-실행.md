@@ -150,7 +150,7 @@ https://github.com/zzimkkong/db_backup_prod
 위 링크에서 최신 dump sql 파일 다운로드 받아서 실행 (위 database, table 생성과 동일하게 mysql 로그인한 상태에서)
 해당 organization에 접근 권한이 없다면 zzimkkong 팀에 요청
 
-# 2. Zzimkkong local 실행
+# 2. Zzimkkong Application local 실행
 
 ***Application을 local 에서 실행한지 아주아주 오래되어 local 관련 코드는 outdated 된 부분이 좀 있다 
 (보통 로컬에서는 테스트만 돌리고 바로 dev 환경에 올려서 UI 활용한 테스트로 넘어감).
