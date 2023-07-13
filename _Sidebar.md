@@ -22,7 +22,7 @@
 - [Time Zone Issue](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-Zzimkkong-Time-Zone-Issue-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88)
 - [키바나 활용하기](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%ED%82%A4%EB%B0%94%EB%82%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [카프카 도입기](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EC%B9%B4%ED%94%84%EC%B9%B4-%EB%8F%84%EC%9E%85%EA%B8%B0)
-- [build.sh 사용법](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-build.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [BE 배포](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BBE%5D-build.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [zzimkkong CLI](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/zzimkkong-CLI-(expect-script))
 - [Troubleshooting 매뉴얼](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Troubleshooting-%EB%A7%A4%EB%89%B4%EC%96%BC)
 - [Application local 실행](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Application-local-%EC%8B%A4%ED%96%89)
@@ -30,6 +30,6 @@
 ## 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
 - [시맨틱 버저닝](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-Semantic-Versioning)
-- [build-fe.sh 사용법](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-build-fe.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [FE 배포](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-build-fe.sh-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ---
