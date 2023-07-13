@@ -1,3 +1,7 @@
+***로컬 상에서 편한 server 작업을 원한다면 https://github.com/woowacourse-teams/2021-zzimkkong/wiki/zzimkkong-CLI-(expect-script) 참고!***
+
+---
+
 # ssh EC2 접속
 
 ## service
