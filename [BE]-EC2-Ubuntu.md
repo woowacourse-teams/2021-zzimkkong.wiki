@@ -4,14 +4,14 @@
 
 # ssh EC2 접속
 
-## service
+## PROD
 ```
-ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.78.60.9
+ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.78.49.55
 ```
 
-## jenkins
+## DB
 ```
-ssh -i [KEY-zzimkkong.pem 경로] ubuntu@15.164.196.248
+ssh -i [KEY-zzimkkong.pem 경로] ubuntu@13.124.237.149
 ```
 
 # server log 확인
