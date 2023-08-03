@@ -4,7 +4,7 @@
 
 # ssh EC2 접속
 
-## PROD
+## PROD(8080), DEV(8081)
 ```
 ssh -i [KEY-zzimkkong.pem 경로] ubuntu@52.78.49.55
 ```
