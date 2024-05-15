@@ -26,6 +26,7 @@
 - [zzimkkong CLI](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/zzimkkong-CLI-(expect-script))
 - [Troubleshooting 매뉴얼](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Troubleshooting-%EB%A7%A4%EB%89%B4%EC%96%BC)
 - [Application local 실행](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/Application-local-%EC%8B%A4%ED%96%89)
+- [슬랙 메세지 발송 실패 이슈 트러블 슈팅](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%EC%8A%AC%EB%9E%99-%EB%A9%94%EC%84%B8%EC%A7%80-%EB%B0%9C%EC%86%A1-%EC%8B%A4%ED%8C%A8-%EC%9D%B4%EC%8A%88-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 ---
 ## 🧩프론트엔드
 - [컴포넌트 API](https://github.com/woowacourse-teams/2021-zzimkkong/wiki/%5BFE%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-API)  
